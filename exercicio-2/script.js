@@ -1,3 +1,4 @@
+
 const produtos = [
     {
         nome: "Notebook",
@@ -8,5 +9,47 @@ const produtos = [
         nome: "Camiseta",
         categoria: "Vestuário",
         preco: 49.90
+    },
+    {
+        nome: "Cafeteira",
+        categoria: "Casa",
+        preco: 199.90
+    },
+    {
+        nome: "Mouse",
+        categoria: "Eletrônicos",
+        preco: 89.90
+    },
+    {
+        nome: "Calça Jeans",
+        categoria: "Vestuário",
+        preco: 129.90
+    },
+    {
+        nome: "Liquidificador",
+        categoria: "Casa",
+        preco: 159.90
     }
 ];
+
+
+
+function mostrarProdutos(lista) {
+    const container = document.getElementById("listaProdutos");
+
+    container.innerHTML = "";
+
+    lista.forEach(function(produto) {
+        const card = document.createElement("div");
+
+        card.innerHTML = `
+            <h2>${produto.nome}</h2>
+            <p>Categoria: ${produto.categoria}</p>
+            <p>Preço: R$ ${produto.preco.toFixed(2)}</p>
+        `;
+
+        container.appendChild(card);
+    });
+}
+
+mostrarProdutos(produtos);
