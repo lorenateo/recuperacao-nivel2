@@ -38,9 +38,9 @@ function mostrarProdutos(lista) {
     container.innerHTML = "";
 
     if (lista.length === 0) {
-    container.innerHTML = "<p>Nenhum produto encontrado.</p>";
-    return;
-}
+        container.innerHTML = "<p>Nenhum produto encontrado.</p>";
+        return;
+    }
 
     lista.forEach(function(produto) {
         const card = document.createElement("div");
@@ -84,8 +84,6 @@ filtroCategoria.addEventListener("change", function() {
     mostrarProdutos(produtosFiltrados);
 });
 
-
-
 const campoBusca = document.getElementById("campoBusca");
 
 campoBusca.addEventListener("input", function() {
@@ -104,4 +102,3 @@ campoBusca.addEventListener("input", function() {
 
     mostrarProdutos(produtosFiltrados);
 });
-
