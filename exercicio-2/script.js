@@ -37,6 +37,11 @@ function mostrarProdutos(lista) {
 
     container.innerHTML = "";
 
+    if (lista.length === 0) {
+    container.innerHTML = "<p>Nenhum produto encontrado.</p>";
+    return;
+}
+
     lista.forEach(function(produto) {
         const card = document.createElement("div");
 
@@ -99,3 +104,4 @@ campoBusca.addEventListener("input", function() {
 
     mostrarProdutos(produtosFiltrados);
 });
+
