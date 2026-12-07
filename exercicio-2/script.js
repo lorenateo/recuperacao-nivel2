@@ -32,8 +32,6 @@ const produtos = [
     }
 ];
 
-
-
 function mostrarProdutos(lista) {
     const container = document.getElementById("listaProdutos");
 
@@ -54,7 +52,6 @@ function mostrarProdutos(lista) {
 
 mostrarProdutos(produtos);
 
-
 const filtroCategoria = document.getElementById("filtroCategoria");
 
 const categorias = [...new Set(produtos.map(function(produto) {
@@ -69,7 +66,6 @@ categorias.forEach(function(categoria) {
 
     filtroCategoria.appendChild(opcao);
 });
-
 
 filtroCategoria.addEventListener("change", function() {
     const categoriaSelecionada = filtroCategoria.value;
