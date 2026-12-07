@@ -78,3 +78,24 @@ filtroCategoria.addEventListener("change", function() {
 
     mostrarProdutos(produtosFiltrados);
 });
+
+
+
+const campoBusca = document.getElementById("campoBusca");
+
+campoBusca.addEventListener("input", function() {
+    const textoDigitado = campoBusca.value.toLowerCase();
+
+    const categoriaSelecionada = filtroCategoria.value;
+
+    const produtosFiltrados = produtos.filter(function(produto) {
+        const nomeCorresponde = produto.nome.toLowerCase().includes(textoDigitado);
+
+        const categoriaCorresponde = categoriaSelecionada === "todos" ||
+            produto.categoria === categoriaSelecionada;
+
+        return nomeCorresponde && categoriaCorresponde;
+    });
+
+    mostrarProdutos(produtosFiltrados);
+});
