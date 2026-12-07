@@ -32,6 +32,8 @@ const produtos = [
     }
 ];
 
+// FUNÇÃO PARA MOSTRAR OS PRODUTOS
+
 function mostrarProdutos(lista) {
     const container = document.getElementById("listaProdutos");
 
@@ -44,6 +46,8 @@ function mostrarProdutos(lista) {
 
     lista.forEach(function(produto) {
         const card = document.createElement("div");
+
+        card.classList.add("card");
 
         card.innerHTML = `
             <h2>${produto.nome}</h2>
@@ -58,7 +62,11 @@ function mostrarProdutos(lista) {
     });
 }
 
+// EXIBIR OS PRODUTOS
+
 mostrarProdutos(produtos);
+
+// CRIAR FILTRO DE CATEGORIAS
 
 const filtroCategoria = document.getElementById("filtroCategoria");
 
@@ -75,6 +83,8 @@ categorias.forEach(function(categoria) {
     filtroCategoria.appendChild(opcao);
 });
 
+// FILTRAR POR CATEGORIA
+
 filtroCategoria.addEventListener("change", function() {
     const categoriaSelecionada = filtroCategoria.value;
 
@@ -86,6 +96,8 @@ filtroCategoria.addEventListener("change", function() {
 
     mostrarProdutos(produtosFiltrados);
 });
+
+// BUSCAR PRODUTOS PELO NOME
 
 const campoBusca = document.getElementById("campoBusca");
 
