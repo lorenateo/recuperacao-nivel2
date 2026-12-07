@@ -53,3 +53,20 @@ function mostrarProdutos(lista) {
 }
 
 mostrarProdutos(produtos);
+
+
+const filtroCategoria = document.getElementById("filtroCategoria");
+
+const categorias = [...new Set(produtos.map(function(produto) {
+    return produto.categoria;
+}))];
+
+categorias.forEach(function(categoria) {
+    const opcao = document.createElement("option");
+
+    opcao.value = categoria;
+    opcao.textContent = categoria;
+
+    filtroCategoria.appendChild(opcao);
+});
+
