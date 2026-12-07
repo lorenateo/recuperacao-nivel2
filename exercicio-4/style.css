@@ -46,6 +46,15 @@ main {
     margin-bottom: 30px;
 }
 
+@media (max-width: 900px) {
+    .filtros {
+        flex-wrap: wrap;
+    }
+
+    .filtros input {
+        min-width: 200px;
+    }
+}
 .filtros input,
 .filtros select {
     padding: 12px;
