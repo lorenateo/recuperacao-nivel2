@@ -44,4 +44,4 @@ Mais do que reunir códigos, este espaço representa meu processo de aprendizage
 
 Este repositório faz parte da minha jornada de aprendizado em tecnologia e representa meu interesse em explorar o desenvolvimento de soluções digitais, ampliar meu repertório técnico e conectar conhecimentos de diferentes áreas.
 
-Cada projeto é uma oportunidade de experimentar, aprender e transformar conhecimentos em prática.recuperacao-nivel2
+Cada projeto é uma oportunidade de experimentar, aprender e transformar conhecimentos em prática.
