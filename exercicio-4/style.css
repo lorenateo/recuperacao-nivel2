@@ -46,6 +46,15 @@ main {
     margin-bottom: 30px;
 }
 
+@media (max-width: 900px) {
+    .filtros {
+        flex-wrap: wrap;
+    }
+
+    .filtros input {
+        min-width: 200px;
+    }
+}
 .filtros input,
 .filtros select {
     padding: 12px;
@@ -68,6 +77,22 @@ main {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+}
+
+/* RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 900px) {
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    main {
+        padding: 25px;
+    }
 }
 
 /* CARDS DE PRODUTOS */
