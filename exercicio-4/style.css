@@ -70,6 +70,22 @@ main {
     gap: 20px;
 }
 
+/* RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 900px) {
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    main {
+        padding: 25px;
+    }
+}
+
 /* CARDS DE PRODUTOS */
 
 .card {
