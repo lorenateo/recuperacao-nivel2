@@ -48,7 +48,10 @@ function mostrarProdutos(lista) {
         card.innerHTML = `
             <h2>${produto.nome}</h2>
             <p>Categoria: ${produto.categoria}</p>
-            <p>Preço: R$ ${produto.preco.toFixed(2)}</p>
+            <p>Preço: R$ ${produto.preco.toLocaleString("pt-BR", {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            })}</p>
         `;
 
         container.appendChild(card);
