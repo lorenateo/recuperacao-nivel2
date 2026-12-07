@@ -70,3 +70,15 @@ categorias.forEach(function(categoria) {
     filtroCategoria.appendChild(opcao);
 });
 
+
+filtroCategoria.addEventListener("change", function() {
+    const categoriaSelecionada = filtroCategoria.value;
+
+    const produtosFiltrados = categoriaSelecionada === "todos"
+        ? produtos
+        : produtos.filter(function(produto) {
+            return produto.categoria === categoriaSelecionada;
+        });
+
+    mostrarProdutos(produtosFiltrados);
+});
